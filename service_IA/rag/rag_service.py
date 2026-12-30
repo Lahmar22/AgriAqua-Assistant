@@ -1,6 +1,6 @@
-from rag.retriever import get_retriever
-from rag.prompt import RAG_PROMPT
-from rag.llm import get_llm
+from .retriever import get_retriever
+from .prompt import RAG_PROMPT
+from .llm import get_llm
 
 
 def ask_question(question: str):
