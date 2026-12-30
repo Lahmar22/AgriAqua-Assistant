@@ -1,16 +1,19 @@
+from pathlib import Path
+
 from langchain_chroma import Chroma
 
-from embedding_model import get_embedding_model
+from .embedding_model import get_embedding_model
 
 
 def test_search():
 
     embedding_model = get_embedding_model()
+    chroma_db_path = Path(__file__).resolve().parents[1] / "chroma_db"
 
     vectorstore = Chroma(
         collection_name="irrigation_documents",
         embedding_function=embedding_model,
-        persist_directory="./chroma_db"
+        persist_directory=str(chroma_db_path)
     )
 
     question = "How can I reduce water consumption?"
