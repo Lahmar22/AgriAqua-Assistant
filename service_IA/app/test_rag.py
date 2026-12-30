@@ -4,7 +4,7 @@ from rag.rag_service import ask_question
 def main():
 
     question = (
-        "Who is the president of France?"
+        "How can I reduce irrigation water consumption?"
     )
 
     result = ask_question(question)
