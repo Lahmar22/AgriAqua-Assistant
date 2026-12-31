@@ -10,6 +10,10 @@ class Settings(BaseSettings):
 
     DATABASE_URL: str
 
+    CHROMA_HOST: str = "localhost"
+    CHROMA_PORT: int = 8001
+    OLLAMA_BASE_URL: str = "http://localhost:11434"
+
     SECRET_KEY: str
     ALGORITHM: str = "HS256"
 
