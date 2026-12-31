@@ -6,7 +6,7 @@ from alembic import context
 
 from app.database.base import Base
 from app.models.user import User
-from backend.app.models.querie import Query
+from app.models.querie import Query
 from app.config.settings import settings
 
 
